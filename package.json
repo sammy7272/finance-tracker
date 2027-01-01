@@ -1,0 +1,42 @@
+{
+  "name": "silt",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal expense tracker. Runs on your computer, or on Vercel behind a password.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --ssr server/index.ts",
+    "build:vercel": "vite build && vite build --ssr server/vercel.ts --mode vercel && node vercel.mjs",
+    "start": "node --disable-warning=ExperimentalWarning start.mjs",
+    "demo": "node --disable-warning=ExperimentalWarning start.mjs --demo",
+    "test": "node --disable-warning=ExperimentalWarning --experimental-strip-types --test \"{server,shared,src}/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/geologica": "^6.0.0",
+    "@hono/node-server": "^2.2.0",
+    "@libsql/client": "^0.18.0",
+    "@number-flow/react": "^0.6.2",
+    "@tanstack/react-query": "^5.108.10",
+    "hono": "^5.0.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "wouter": "^3.13.0",
+    "write-excel-file": "^4.1.23",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

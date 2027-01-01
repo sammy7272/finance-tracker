@@ -10,7 +10,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build && vite build --ssr server/index.ts",
-    "build:vercel": "vite build && vite build --ssr server/vercel.ts --mode vercel && node vercel.mjs",
+    "build:vercel": "vite build && vite build --ssr server/vercel.ts --mode vercel && node pack-for-vercel.mjs",
     "start": "node --disable-warning=ExperimentalWarning start.mjs",
     "demo": "node --disable-warning=ExperimentalWarning start.mjs --demo",
     "test": "node --disable-warning=ExperimentalWarning --experimental-strip-types --test \"{server,shared,src}/**/*.test.ts\"",

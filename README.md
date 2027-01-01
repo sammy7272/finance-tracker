@@ -55,7 +55,7 @@ On your computer, everything is in the `data` folder. Git ignores that folder, s
 | Folder | What is in it |
 | --- | --- |
 | `server` | The database, the API, signing in and the Excel files. `sqlite.ts` is the file on your computer, `hosted.ts` the online database |
-| `vercel.mjs` | Lays the built app out for Vercel |
+| `pack-for-vercel.mjs` | Lays the built app out for Vercel |
 | `shared` | Dates, the budget-text reader and the types both sides use |
 | `src/pages`, `src/components` | The interface |
 | `src/jar` | The glass jar: one WebGL shader and the code that moves it |
